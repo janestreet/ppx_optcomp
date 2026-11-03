@@ -1,5 +1,4 @@
-ppx_optcomp - Optional compilation for OCaml
-============================================
+# ppx_optcomp - Optional compilation for OCaml
 
 
 ppx\_optcomp stands for Optional Compilation. It is a tool used to
